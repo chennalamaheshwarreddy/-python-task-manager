@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #2563eb;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #64748b;
+}
+
+.add-section, .task-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    margin-bottom: 18px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 75px;
+}
+
+button {
+    border: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+    background: #2563eb;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.task-card {
+    border: 1px solid #e2e8f0;
+    padding: 18px;
+    border-radius: 9px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.task-info {
+    flex: 1;
+    min-width: 180px;
+}
+
+.task-info h3 {
+    margin-bottom: 7px;
+}
+
+.task-info p {
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.task-info small {
+    color: #2563eb;
+}
+
+.completed h3 {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.actions {
+    width: 210px;
+}
+
+.actions form {
+    margin-bottom: 8px;
+}
+
+.actions input {
+    padding: 8px;
+    margin-bottom: 5px;
+}
+
+.actions button {
+    width: 100%;
+}
+
+.complete-btn {
+    background: #16a34a;
+}
+
+.edit-btn {
+    background: #d97706;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.empty {
+    color: #64748b;
+    text-align: center;
+    padding: 20px;
+}
+
+.message {
+    background: #dcfce7;
+    color: #166534;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+}
+
+@media (max-width: 600px) {
+    .task-card {
+        flex-direction: column;
+    }
+
+    .actions {
+        width: 100%;
+    }
+}
