@@ -34,6 +34,23 @@ pipeline {
                 sh 'docker build -t python-task-manager:${BUILD_NUMBER} .'
             }
         }
+
+	stage('Deploy Application') {
+            steps {
+                echo 'Deploying Flask application...'
+
+                sh '''
+                    docker rm -f task-manager-cd || true
+
+                    docker run -d \
+                        --name task-manager-cd \
+                        -p 5002:5000 \
+                        -v task-manager-cd-data:/app/instance \
+                        --restart unless-stopped \
+                        python-task-manager:${BUILD_NUMBER}
+                '''
+            }
+        }
     }
 
     post {
